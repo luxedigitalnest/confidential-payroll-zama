@@ -1,0 +1,44 @@
+{
+  "checkedUtc": "2026-12-17T13:52:50.453Z",
+  "chainId": 97,
+  "contract": "0xd4c7e56288f0230e8beff48f8e05226ec367220c",
+  "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "receipts": {
+    "deployment": {
+      "hash": "0x273c185bb59bac5b03b759d2de856b6592104b6c182573881ec89b4e421195be",
+      "status": "success",
+      "block": "149012109"
+    },
+    "mintMock": {
+      "hash": "0xe68fecb8640be7b1e27b1eb20d90b388815c3ac468520a7c8d89a4d1d39a374d",
+      "status": "success",
+      "block": "149012941"
+    },
+    "authorization": {
+      "hash": "0xe3e30b1fba24d2e88a941561729cac5fd099a8808973a69d015c71e69ab63f98",
+      "status": "success",
+      "block": "149013072"
+    },
+    "issue": {
+      "hash": "0xb5b8e36b6bd12cb844a38e84b1f94c4ec13244741ba3ceea5257c32896ffaa1a",
+      "status": "success",
+      "block": "149013144"
+    },
+    "claim": {
+      "hash": "0x05e48a57af9132073a55098622f1a76e89b36f7a1b39f69e2e3531b6f77244df",
+      "status": "success",
+      "block": "149013216"
+    },
+    "revoke": {
+      "hash": "0xe4bb2be4be7f93cabe6a9f610b7a34647398448528128a320e4d898cd5b7a355",
+      "status": "success",
+      "block": "149013264"
+    }
+  },
+  "voucherId": 1,
+  "employee": "0xADFC0cb6819BC49939b021E45b0d43306575e5d3",
+  "paymentRequested": true,
+  "operatorActive": false,
+  "decryptedTransferredBaseUnits": "1",
+  "decryptionEvidence": "transferred-amount.png (observed in Chrome UI)"
+}

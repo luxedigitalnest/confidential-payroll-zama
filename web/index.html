@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Confidential Payroll</title></head>
+<body><main><header><span>BNB TESTNET / ZAMA FHE</span><h1>Confidential Payroll</h1><p>Issue encrypted payroll vouchers and request confidential token payments.</p></header>
+<section><h2>Connection</h2><label>Deployed contract address<input id="contract" placeholder="0x…" autocomplete="off"></label><button id="connect">Connect wallet</button><button id="deploy">Deploy on BNB testnet</button><p id="account">Wallet disconnected</p></section>
+<section><h2>Testnet funding</h2><button id="mint">Mint 1 mock USDC</button><button id="shield">Shield 1 mock USDC</button><p>BNB testnet only. Mock tokens have no cash value.</p></section>
+<section><h2>Issue a voucher</h2><label>Employee address<input id="employee" placeholder="0x…" autocomplete="off"></label><label>Amount in token base units<input id="amount" type="number" min="0" max="4294967295" step="1"></label><button id="authorize">Authorize payroll for 1 hour</button><button id="revoke">Revoke authorization</button><button id="issue">Encrypt and issue</button></section>
+<section><h2>Review a voucher</h2><label>Voucher ID<input id="id" type="number" min="0" step="1" value="0"></label><button id="inspect">Check status</button><button id="decrypt">Decrypt amount</button><button id="ack">Request payment</button><button id="paid">Decrypt transferred amount</button><p id="details"></p></section>
+<p id="message" role="status" aria-live="polite"></p><footer>Token operator approval allows this payroll contract to transfer your token balance until expiry. Verify the token and contract addresses. Addresses and payment requests are public. A transfer can return zero when funds are insufficient.</footer></main>
+<script type="module" src="/src.js"></script></body></html>
