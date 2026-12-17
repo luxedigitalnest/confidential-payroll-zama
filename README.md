@@ -27,7 +27,7 @@ The contract requires an ERC-7984-compatible token and an employer-approved oper
 The original template license remains in LICENSE. TestConfidentialToken is a test-only stub.
 ## Pitch video
 
-media/confidential-payroll-pitch.mp4 is a three-minute narrated, 1280×720 slide presentation using the actual testnet UI evidence. It contains no browser chrome. To regenerate on Windows, run python make-pitch.py, then .\narrate-pitch.ps1 and python render-pitch-video.py. The scripts require Pillow, Windows Speech and ffmpeg.
+media/confidential-payroll-pitch.mp4 is a three-minute narrated, 1280×720 slide presentation using the actual testnet UI evidence. It contains no browser chrome.
 
 ## Verified deployment
 
@@ -37,10 +37,12 @@ See evidence/testnet-verification.json for transaction receipts and evidence/tra
 
 X announcement: https://x.com/LuxeDigitalNest/status/2133562747488993490
 
-Public source release for the BNB Privacy Hackathon. The hosted demo link is provided in the repository description when available.
+Public demo: https://luxedigitalnest.github.io/confidential-payroll-zama/
+
+HackQuest project: https://www.hackquest.io/projects/Confidential-Payroll
 
 ## Static hosting
 
-Build from web with npm ci and npm run build, then publish web/dist on an HTTPS static host. The included public/_headers supports Netlify and Cloudflare Pages. web/vercel.json supplies equivalent Vercel headers. The browser needs cross-origin isolation for FHE. Verify window.crossOriginIsolated and wallet connectivity after deployment. No hosted deployment has been verified.
+Build from web with npm ci and npm run build, then publish web/dist on an HTTPS static host. The included public/_headers supports Netlify and Cloudflare Pages. web/vercel.json supplies equivalent Vercel headers. The browser needs cross-origin isolation for FHE. Verify window.crossOriginIsolated and wallet connectivity after deployment. The GitHub Pages demo uses a service worker to add isolation headers and may reload once on first visit. Chrome verified crossOriginIsolated on the hosted page. Wallet operations still require the user to review and confirm requests. The checked-in docs directory is the Pages build, generated with npm run build -- --base /confidential-payroll-zama/ from web.
 
-The RPC verifier writes rpc-verification.json. It cannot decrypt amounts and preserves the original UI evidence separately. The source archive excludes screenshots and the pitch.
+The RPC verifier writes rpc-verification.json. It cannot decrypt amounts and preserves the original UI evidence separately. The public repository includes the testnet evidence and pitch video under evidence/ and media/.
